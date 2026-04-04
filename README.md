@@ -1,16 +1,26 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# 🚀 Dhanush Mathan — Portfolio
+ 
+A modern, fully responsive personal portfolio website built with **React 19** and **Tailwind CSS v4**.  
+Features smooth animations, typewriter effects, scroll-spy navigation, and a validated contact form.
+ 
+---
+ 
+## 📸 Preview
+ 
+| Desktop | Tablet | Mobile |
+|--------|--------|--------|
+| Full navbar + hero layout | Responsive grid sections | Bottom-drawer nav |
+ 
+---
+ 
+## 🛠️ Tech Stack
+ 
+| Layer | Technology |
+|-------|-----------|
+| Frontend Framework | React 19 |
+| Styling | Tailwind CSS v4 |
+| Build Tool | Vite 6 |
+| Icons | Devicon CDN |
+| Fonts | Syne + DM Sans (Google Fonts) |
+ 
+---

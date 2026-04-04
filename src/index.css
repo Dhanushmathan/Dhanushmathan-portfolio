@@ -3,4 +3,162 @@
 
 @theme {
     --font-poppins: 'Poppins', sans-serif;
+    --color-primary: #0a1628;
+    --color-surface: #0d1e35;
+    --color-card: rgba(255,255,255,0.03);
+    --color-cyan: #22d3ee;
+    --color-blue: #3b82f6;
+    --color-border: rgba(255,255,255,0.07);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #0a1628; }
+::-webkit-scrollbar-thumb { background: #22d3ee44; border-radius: 999px; }
+
+/* Cursor blink */
+.cursor-blink {
+  animation: blink 1s step-end infinite;
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Blob animation */
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.1;
+  animation: blobMove 8s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+@keyframes blobMove {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(30px, 20px) scale(1.15); }
+}
+
+/* Fade in up */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-in-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #22d3ee, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Card background */
+.card-bg {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+/* Mesh background */
+.mesh-bg {
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(34,211,238,0.07) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 20%, rgba(59,130,246,0.07) 0%, transparent 55%),
+    #0a1628;
+}
+
+/* Glow button */
+.glow-btn {
+  transition: all 0.3s ease;
+}
+.glow-btn:hover {
+  box-shadow: 0 0 28px rgba(34,211,238,0.45);
+  transform: translateY(-2px);
+}
+
+/* Nav link underline */
+.nav-link::after {
+  content: '';
+  display: block;
+  height: 2px;
+  width: 0;
+  background: linear-gradient(90deg, #22d3ee, #3b82f6);
+  transition: width 0.3s ease;
+  border-radius: 999px;
+}
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Skill card hover */
+.skill-card {
+  transition: all 0.3s ease;
+}
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(34,211,238,0.18);
+  border-color: rgba(34,211,238,0.3) !important;
+}
+
+/* Project card hover */
+.project-card {
+  transition: all 0.35s ease;
+}
+.project-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Photo ring */
+.photo-ring {
+  background: linear-gradient(135deg, #22d3ee, #3b82f6, #8b5cf6);
+  padding: 3px;
+  border-radius: 50%;
+}
+.photo-inner {
+  background: #0f2040;
+  border-radius: 50%;
+  overflow: hidden;
+  /* width: 100%;
+  height: 100%; */
+}
+
+/* Tag chip */
+.tag-chip {
+  background: rgba(34,211,238,0.08);
+  border: 1px solid rgba(34,211,238,0.25);
+  color: #22d3ee;
+  border-radius: 9999px;
+  padding: 2px 12px;
+  font-size: 0.72rem;
+  font-weight: 500;
+}
+
+/* Input */
+.form-input {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 12px 16px;
+  color: white;
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color 0.3s;
+  width: 100%;
+}
+.form-input:focus {
+  border-color: #22d3ee;
+}
+.form-input::placeholder {
+  color: rgba(255,255,255,0.25);
 }
